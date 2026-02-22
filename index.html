@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ishimwe Kevin Portfolio</title>
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<header class="header">
+<h2><span class="logo">Kevin</span>Portfolio</h2>
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#calculator">Calculator</a>
+<a href="#contact">Contact</a>
+<button id="darkBtn">🌙</button>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-left">
+<img src="kevin.jpeg" class="profile">
+</div>
+
+<div class="hero-right">
+<h1>Ishimwe Kevin</h1>
+<h2>Frontend Developer</h2>
+<p>"Building Modern & Responsive Websites"</p>
+<a href="#projects" class="btn">View My Work</a>
+</div>
+</section>
+
+<div class="grid">
+
+<div class="card" id="about">
+<h3>About Me</h3>
+<p>Year II Computer Science student at INES Ruhengeri passionate about web development.</p>
+</div>
+
+<div class="card" id="skills">
+<h3>Technical Skills</h3>
+<p>HTML</p><div class="bar html"></div>
+<p>CSS</p><div class="bar css"></div>
+<p>JavaScript</p><div class="bar js"></div>
+<p>GitHub</p><div class="bar git"></div>
+</div>
+
+<div class="card" id="projects">
+<h3>Projects</h3>
+<ul>
+<li>Bigwi Jersey System</li>
+<li>Library Website</li>
+<li>Network Project</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Download CV</h3>
+<a href="c:\Users\USER\Desktop\portfolio\Ishimwe_Kevin_CV.pdf" class="download">Download CV</a>
+</div>
+
+<div class="card" id="calculator">
+<h3>Musanze Fare Calculator</h3>
+<input type="number" id="distance" placeholder="Enter Distance KM">
+<button onclick="calculate()">Calculate</button>
+<h2 id="result"></h2>
+</div>
+
+<div class="card" id="contact">
+<h3>Contact Me</h3>
+<p>Email: kevinishimwe645@gmail.com</p>
+<p>Phone: 0791749067</p>
+
+<form id="form">
+<input type="text" placeholder="Name" required>
+<input type="email" placeholder="Email" required>
+<textarea placeholder="Message" required></textarea>
+<button type="submit">Send Message</button>
+</form>
+</div>
+
+</div>
+
+<footer>
+<p id="year"></p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
